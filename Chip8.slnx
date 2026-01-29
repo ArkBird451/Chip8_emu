@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Chip8.vcxproj" Id="2f2cea57-57fb-4cd4-b80f-606d3d9aa49c" />
+</Solution>
